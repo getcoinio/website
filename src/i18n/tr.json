@@ -1,5 +1,5 @@
 {
-  "meta.title": "Coinio — Ücretsiz Açık Kaynak Abonelik Takibi",
+  "meta.title": "Coinio: Ücretsiz açık kaynak abonelik takibi",
   "meta.description": "Ücretsiz açık kaynak abonelik ve fatura takibi: aile ve ortak planlar, passkey girişi, Firefly III eşitleme, hatırlatma ve widget. Bulut veya Docker.",
   "og.title": "Coinio: Unuttuğun abonelik kalmasın",
   "og.description": "Ücretsiz çevrimiçi kullan ya da kendi sunucuna kur: açık kaynak abonelik ve fatura takibi.",
@@ -160,6 +160,6 @@
   "footer.firefly": "Firefly III eşitleme",
   "footer.spreadsheet": "Excel mi Coinio mu?",
   "features.familyTitle": "Aile ve ortak abonelikler",
-  "features.familyBody": "Hane kur, tek kullanımlık davet bağlantısıyla aile üyelerini ekle, ortak planları eşit veya özel tutarlarla böl — kişisel abonelikler gizli kalırken herkes kendi payını görsün.",
+  "features.familyBody": "Hane kur, tek kullanımlık davet bağlantısıyla aile üyelerini ekle, ortak planları eşit veya özel tutarlarla böl. Kişisel abonelikler gizli kalır, herkes yalnız kendi payını görür.",
   "own.dokploy": "<strong>Dokploy'da tek tıkla (yakında).</strong> Resmî Dokploy şablon PR'ı kabul edildi; bugün de Docker, Compose, Unraid ve CasaOS ile hemen kurulur."
 }
