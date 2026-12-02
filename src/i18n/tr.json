@@ -1,7 +1,7 @@
 {
   "meta.title": "Coinio — Ücretsiz Açık Kaynak Abonelik Takibi",
   "meta.description": "Ücretsiz açık kaynak abonelik ve fatura takibi: aile ve ortak planlar, passkey girişi, Firefly III eşitleme, hatırlatma ve widget. Bulut veya Docker.",
-  "og.title": "Coinio: bütün aboneliklerin tek sakin sayfada",
+  "og.title": "Coinio: Unuttuğun abonelik kalmasın",
   "og.description": "Ücretsiz çevrimiçi kullan ya da kendi sunucuna kur: açık kaynak abonelik ve fatura takibi.",
   "app.description": "Aile ve ortak planlar, passkey girişi, yenileme hatırlatmaları, çoklu para birimi, Wallos aktarımı, MCP sunucusu ve widget destekli açık kaynak abonelik ve fatura takibi.",
   "nav.home": "Coinio ana sayfa",
@@ -21,7 +21,7 @@
   "lang.dismiss": "Kapat",
   "hero.eyebrow": "Ücretsiz · Açık kaynak · Bulut ya da kendi sunucun",
   "hero.sep": ": ",
-  "hero.title": "Bütün aboneliklerin<br>tek sakin sayfada<span class=\"pd\">.</span>",
+  "hero.title": "Unuttuğun abonelik<br>kalmasın<span class=\"pd\">.</span>",
   "hero.lede": "Coinio neye para ödediğini takip eder, yenilemeden önce uyarır. İster ücretsiz bulutumuzda hemen başla, ister kendi sunucuna kur.",
   "hosted.cta": "Ücretsiz kullan",
   "hosted.barQ": "Kurmak istemiyor musun?",
