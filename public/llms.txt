@@ -24,7 +24,7 @@ Coinio keeps every recurring payment on one page: what is due this week, what is
 
 - Script: `curl -fsSL https://getcoinio.me/install | sh` (checks for Docker, starts Coinio on port 8080, offers a Cloudflare Tunnel for https)
 - Docker: `docker run -d --name coinio --restart unless-stopped -p 8080:8080 -v coinio-data:/data ghcr.io/getcoinio/coinio:latest`
-- Also: Docker Compose, official Dokploy template (PR merged, one-click deploy coming soon), Unraid Community Applications, CasaOS, Portainer.
+- Also: Docker Compose, the official Dokploy template list (Create Service › Template › "Coinio"), Unraid Community Applications, CasaOS, Portainer.
 
 ## Links
 
