@@ -47,7 +47,7 @@
   "pfaq.switch.q": "Ne zaman tablodan özel uygulamaya geçmek mantıklı olur?",
   "pfaq.switch.a": "<p>Yıllık abonelikler, dövizli servisler ve unutulan deneme süreleri başladığında statik tablolar kaçırmaya başlar; o noktada otomatik uyarı işi kurtarır.</p>",
   "pfaq.import.q": "Tablodaki aboneliklerimi geçirmek uzun sürer mi?",
-  "pfaq.import.a": "<p>161 hazır servis sayesinde adını yazmanla logosu, kategorisi ve dönemi gelir; çoğu kişi listesini iki dakikada girer.</p>",
+  "pfaq.import.a": "<p>162 hazır servis sayesinde adını yazmanla logosu, kategorisi ve dönemi gelir; çoğu kişi listesini iki dakikada girer.</p>",
   "pfaq.export.q": "İstersem verimi tekrar Excel’e alabilir miyim?",
   "pfaq.export.a": "<p>Evet. Ayarlar bölümünden tüm aboneliklerini ve ödeme geçmişini istediğin an CSV veya JSON olarak indirebilirsin.</p>",
   "pfaq.currency.q": "Döviz kurlarını nasıl hesaplıyor?",

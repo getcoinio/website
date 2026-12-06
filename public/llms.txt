@@ -1,6 +1,6 @@
 # Coinio
 
-> Coinio is a free, open-source (MIT) subscription and bill tracker (v0.4.0). Use the free hosted app at https://app.getcoinio.me (no ads, no tracking, encrypted EU backups) or self-host it as one Docker image with one SQLite file on your own server (VPS, home server, NAS, Raspberry Pi; amd64 and arm64).
+> Coinio is a free, open-source (MIT) subscription and bill tracker (v0.4.1). Use the free hosted app at https://app.getcoinio.me (no ads, no tracking, encrypted EU backups) or self-host it as one Docker image with one SQLite file on your own server (VPS, home server, NAS, Raspberry Pi; amd64 and arm64).
 
 Coinio keeps every recurring payment on one page: what is due this week, what is left to pay this month and what the year costs, converted into one main currency with daily exchange rates.
 
@@ -13,7 +13,7 @@ Coinio keeps every recurring payment on one page: what is due this week, what is
 - Real billing cycles: weekly, monthly or yearly, every N cycles, charged automatically or paid by hand; mark paid, skip a period, pause.
 - Calendar of due dates and reminders before anything renews, by email, Telegram, Discord, Slack, ntfy, Gotify, Pushover, webhook or Apprise, with several reminders per subscription and editable message templates.
 - Any ISO currency per subscription, including zero-decimal ones such as JPY and KRW; totals converted with daily European Central Bank reference rates (via Frankfurter).
-- 161 built-in services with logos, categories and billing cycles; other sites get their own icon.
+- 162 built-in services with logos, categories and billing cycles; other sites get their own icon.
 - Import from Wallos JSON (including Paid By mapped to household members) or Coinio's own JSON exports (including payment history); export to CSV or JSON.
 - Built-in MCP server (Model Context Protocol) with OAuth at /mcp, so Claude, ChatGPT and other MCP clients can list, add and update subscriptions.
 - Home Screen and Lock Screen widgets: one-step iPhone Scriptable setup and cross-platform ScriptWidget package (iPhone, Android, Mac, Linux).

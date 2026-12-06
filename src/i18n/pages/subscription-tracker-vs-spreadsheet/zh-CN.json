@@ -47,7 +47,7 @@
   "pfaq.switch.q": "什么时候专用订阅工具比表格更好？",
   "pfaq.switch.a": "<p>一旦涉及年付、多币种或需要自动提醒时，静态表格就容易遗漏扣费。</p>",
   "pfaq.import.q": "把表格里的订阅录进去快吗？",
-  "pfaq.import.a": "<p>内置 161 个常见服务模板，两分钟即可录完。</p>",
+  "pfaq.import.a": "<p>内置 162 个常见服务模板，两分钟即可录完。</p>",
   "pfaq.export.q": "之后还能导回 CSV 或 Excel 吗？",
   "pfaq.export.a": "<p>可以，随时在设置里一键导出 CSV 或 JSON。</p>",
   "pfaq.currency.q": "汇率是怎么算的？",

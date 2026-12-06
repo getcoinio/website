@@ -40,7 +40,7 @@
   "install.scriptNote": "Comprueba que Docker esté instalado, inicia Coinio en el puerto 8080 y te ofrece un Cloudflare Tunnel para tener https.",
   "install.dockerNote": "Después abre <span class=\"mono\">http://your-server:8080</span> y crea tu cuenta. Imágenes para amd64 y arm64.",
   "install.composeNote": "Los datos se guardan en <span class=\"mono\">./data</span>, junto al archivo. Pon tu zona horaria en <span class=\"mono\">TZ</span> (p. ej. <span class=\"mono\">Europe/Madrid</span>) en un archivo <span class=\"mono\">.env</span>.",
-  "install.dokployNote": "La PR de la plantilla oficial de Dokploy ya fue aceptada: la instalación en un clic llegará pronto. Ya puedes desplegar desde Git en el puerto 8080.",
+  "install.dokployNote": "Coinio está en la lista de plantillas de Dokploy: en tu proyecto, elige Create Service › Template y busca Coinio. ¿Prefieres Git? Usa el repositorio de arriba con el puerto 8080.",
   "install.unraidNote": "Ejecútalo en la terminal de Unraid y luego ve a Docker › Add Container › Template › Coinio.",
   "also.label": "También en",
   "also.soon": "pronto",
@@ -64,7 +64,7 @@
   "features.remindersBody": "Todos los vencimientos en un calendario. Antes de cada renovación te avisa por correo, Telegram, Discord o Slack, con varios recordatorios por suscripción si quieres, para que nada te pille por sorpresa.",
   "features.currencyTitle": "Cualquier moneda",
   "features.currencyBody": "Netflix en pesos, ChatGPT en dólares, el hosting en euros. Con tipos de cambio diarios, todo se suma en un solo total en tu moneda.",
-  "features.catalogTitle": "161 servicios incluidos",
+  "features.catalogTitle": "162 servicios incluidos",
   "features.catalogBody": "Escribe «spot» y Spotify se rellena con su logo, su categoría y su periodicidad. El resto toma el icono de su propia web.",
   "features.aiTitle": "Pregunta a Claude o ChatGPT",
   "features.aiBody": "Un servidor MCP integrado con OAuth. Pregunta «¿qué se renueva esta semana?» o «marca el alquiler como pagado» desde claude.ai o tu móvil.",
@@ -161,5 +161,5 @@
   "footer.spreadsheet": "Gestor vs hoja de cálculo",
   "features.familyTitle": "Familia y planes compartidos",
   "features.familyBody": "Crea un hogar, invita con enlaces de un solo uso y divide gastos a partes iguales o personalizadas — lo personal sigue privado mientras cada uno ve su parte.",
-  "own.dokploy": "<strong>Un clic en Dokploy (pronto).</strong> La PR de la plantilla oficial de Dokploy fue aceptada; ya disponible con Docker, Compose, Unraid y CasaOS."
+  "own.dokploy": "<strong>Un clic en Dokploy.</strong> Coinio está en la lista oficial de plantillas de Dokploy; también funciona con Docker, Compose, Unraid y CasaOS."
 }

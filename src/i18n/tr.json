@@ -40,7 +40,7 @@
   "install.scriptNote": "Docker'ın kurulu olduğunu kontrol eder, Coinio'yu 8080 portunda başlatır ve https için Cloudflare Tunnel kurmayı önerir.",
   "install.dockerNote": "Sonra <span class=\"mono\">http://your-server:8080</span> adresini aç ve hesabını oluştur. İmajlar amd64 ve arm64 için hazır.",
   "install.composeNote": "Veri, dosyanın yanındaki <span class=\"mono\">./data</span> klasörüne yazılır. <span class=\"mono\">TZ</span> değerine <span class=\"mono\">.env</span> dosyasında kendi saat dilimini yaz (örneğin <span class=\"mono\">Europe/Istanbul</span>).",
-  "install.dokployNote": "Resmî Dokploy şablon PR'ı kabul edildi; çok yakında Dokploy şablon listesinden tek tıkla kurulabilecek. Şimdiden Git üzerinden 8080 portuna kurabilirsin.",
+  "install.dokployNote": "Coinio, Dokploy şablon listesinde: projende Create Service › Template'i seçip Coinio'yu arat. Git'ten kurmak istersen yukarıdaki depoyu 8080 portuyla kullanabilirsin.",
   "install.unraidNote": "Unraid terminalinde çalıştır, sonra Docker › Add Container › Template › Coinio yolunu izle.",
   "also.label": "Ayrıca",
   "also.soon": "yakında",
@@ -64,7 +64,7 @@
   "features.remindersBody": "Bütün ödeme günleri tek takvimde. Bir şey yenilenmeden günler önce e-posta, Telegram, Discord ya da Slack'ten haber alırsın; istersen abonelik başına birkaç hatırlatma da kurarsın.",
   "features.currencyTitle": "Her para birimi",
   "features.currencyBody": "Netflix TL, ChatGPT dolar, hosting euro olsun; günlük kurla hepsi kendi para biriminde tek toplama çevrilir.",
-  "features.catalogTitle": "161 hazır servis",
+  "features.catalogTitle": "162 hazır servis",
   "features.catalogBody": "\"spot\" yazınca Spotify logosu, kategorisi ve ödeme dönemiyle gelir. Listede olmayanlar kendi sitesinin ikonunu alır.",
   "features.aiTitle": "Claude'a ya da ChatGPT'ye sor",
   "features.aiBody": "OAuth destekli yerleşik bir MCP sunucusu var. Telefonundan ya da claude.ai'dan \"bu hafta ne yenileniyor?\" ya da \"kirayı ödendi olarak işaretle\" demen yeter.",
@@ -161,5 +161,5 @@
   "footer.spreadsheet": "Excel mi Coinio mu?",
   "features.familyTitle": "Aile ve ortak abonelikler",
   "features.familyBody": "Hane kur, tek kullanımlık davet bağlantısıyla aile üyelerini ekle, ortak planları eşit veya özel tutarlarla böl. Kişisel abonelikler gizli kalır, herkes yalnız kendi payını görür.",
-  "own.dokploy": "<strong>Dokploy'da tek tıkla (yakında).</strong> Resmî Dokploy şablon PR'ı kabul edildi; bugün de Docker, Compose, Unraid ve CasaOS ile hemen kurulur."
+  "own.dokploy": "<strong>Dokploy'da tek tıkla.</strong> Coinio resmî Dokploy şablon listesinde; Docker, Compose, Unraid ve CasaOS ile de kurulur."
 }

@@ -43,7 +43,7 @@
   "steps.title": "Prêt en 60 secondes",
   "steps.lede": "Sans carte bancaire ni installation de serveur.",
   "steps.1": "Ouvrez <strong>app.getcoinio.me/signup</strong> avec e-mail, passkey, Google ou GitHub.",
-  "steps.2": "Ajoutez vos services depuis le <strong>catalogue de 161 services</strong> ou importez depuis Wallos.",
+  "steps.2": "Ajoutez vos services depuis le <strong>catalogue de 162 services</strong> ou importez depuis Wallos.",
   "steps.3": "Choisissez votre devise et activez les <strong>rappels avant échéance</strong>.",
   "move.title": "Envie d’auto-héberger plus tard ?",
   "move.body": "Téléchargez votre export JSON Coinio avec l’historique des paiements et importez-le dans votre conteneur Docker à tout moment.",

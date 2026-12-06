@@ -40,7 +40,7 @@
   "install.scriptNote": "Prüft, ob Docker vorhanden ist, startet Coinio auf Port 8080 und bietet einen Cloudflare Tunnel für https an.",
   "install.dockerNote": "Öffnen Sie dann <span class=\"mono\">http://your-server:8080</span> und erstellen Sie Ihr Konto. Images für amd64 und arm64.",
   "install.composeNote": "Die Daten landen in <span class=\"mono\">./data</span> neben der Datei. Setzen Sie <span class=\"mono\">TZ</span> in einer <span class=\"mono\">.env</span>-Datei auf Ihre Zeitzone (z. B. <span class=\"mono\">Europe/Berlin</span>).",
-  "install.dokployNote": "Der offizielle Dokploy-Template-PR wurde angenommen — die Ein-Klick-Installation über Dokploy Templates kommt bald. Schon jetzt per Git auf Port 8080 installierbar.",
+  "install.dokployNote": "Coinio ist in der Dokploy-Template-Liste: Wählen Sie im Projekt Create Service › Template und suchen Sie nach Coinio. Lieber per Git? Nutzen Sie das Repository oben mit Port 8080.",
   "install.unraidNote": "Im Unraid-Terminal ausführen, dann Docker › Add Container › Template › Coinio.",
   "also.label": "Auch auf",
   "also.soon": "bald",
@@ -64,7 +64,7 @@
   "features.remindersBody": "Alle Fälligkeiten in einem Kalender. Vor jeder Verlängerung meldet sich Coinio per E-Mail, Telegram, Discord oder Slack, auf Wunsch mehrfach pro Abo – so gibt es keine Überraschungen.",
   "features.currencyTitle": "Jede Währung",
   "features.currencyBody": "Netflix in Euro, ChatGPT in Dollar, Hosting in Franken. Tagesaktuelle Kurse fassen alles zu einer Summe in Ihrer Währung zusammen.",
-  "features.catalogTitle": "161 Dienste eingebaut",
+  "features.catalogTitle": "162 Dienste eingebaut",
   "features.catalogBody": "Tippen Sie „spot“, und Spotify wird mit Logo, Kategorie und Abrechnungszeitraum ausgefüllt. Alles andere bekommt das Icon der eigenen Website.",
   "features.aiTitle": "Claude oder ChatGPT fragen",
   "features.aiBody": "Ein eingebauter MCP-Server mit OAuth. Fragen Sie auf claude.ai oder am Handy „Was verlängert sich diese Woche?“ oder „Markiere die Miete als bezahlt“.",
@@ -161,5 +161,5 @@
   "footer.spreadsheet": "Tracker vs. Tabelle",
   "features.familyTitle": "Familie & geteilte Abos",
   "features.familyBody": "Haushalt anlegen, Mitglieder per Einmal-Link einladen und Abos fair oder individuell aufteilen — persönliche Einträge bleiben privat, jeder sieht seinen Anteil.",
-  "own.dokploy": "<strong>Ein-Klick auf Dokploy (bald).</strong> Offizieller Dokploy-Template-PR wurde angenommen; heute schon per Docker, Compose, Unraid und CasaOS startklar."
+  "own.dokploy": "<strong>Ein Klick auf Dokploy.</strong> Coinio ist in der offiziellen Dokploy-Template-Liste; Docker, Compose, Unraid und CasaOS gehen auch."
 }

@@ -40,7 +40,7 @@
   "install.scriptNote": "检查 Docker，在 8080 端口启动 Coinio，并可选用 Cloudflare Tunnel 提供 https 访问。",
   "install.dockerNote": "然后打开 <span class=\"mono\">http://your-server:8080</span> 并创建账户。提供 amd64 和 arm64 镜像。",
   "install.composeNote": "数据保存在文件旁的 <span class=\"mono\">./data</span> 目录中。在 <span class=\"mono\">.env</span> 文件里把 <span class=\"mono\">TZ</span> 设为你所在的时区（例如 <span class=\"mono\">Asia/Shanghai</span>）。",
-  "install.dokployNote": "官方 Dokploy 模板 PR 已合并，很快就能在 Dokploy 模板列表中一键安装；现在也可通过 Git 部署到 8080 端口。",
+  "install.dokployNote": "Coinio 已在 Dokploy 模板列表中：在项目里选择 Create Service › Template 并搜索 Coinio。想通过 Git 部署？使用上方仓库，端口 8080。",
   "install.unraidNote": "在 Unraid 终端中运行，然后依次进入 Docker › Add Container › Template › Coinio。",
   "also.label": "也支持",
   "also.soon": "即将推出",
@@ -64,7 +64,7 @@
   "features.remindersBody": "所有到期日都在一个日历上。任何订阅续费前几天，都会通过电子邮件、Telegram、Discord、Slack 等渠道提醒你，每个订阅还能设置多次提醒，不再有意外扣款。",
   "features.currencyTitle": "支持任意币种",
   "features.currencyBody": "Netflix 用人民币，ChatGPT 用美元，主机用欧元。每日汇率会把它们换算成你的主币种，汇总成一个总额。",
-  "features.catalogTitle": "内置 161 个服务",
+  "features.catalogTitle": "内置 162 个服务",
   "features.catalogBody": "输入“spot”，Spotify 的图标、分类和计费周期就会自动填好。其他服务则使用其网站的图标。",
   "features.aiTitle": "问 Claude 或 ChatGPT",
   "features.aiBody": "内置支持 OAuth 的 MCP 服务器。在 claude.ai 或手机上问一句“这周有哪些续费？”或“把房租标记为已付款”。",
@@ -161,5 +161,5 @@
   "footer.spreadsheet": "对比表格记账",
   "features.familyTitle": "家庭与共享订阅",
   "features.familyBody": "创建家庭空间，用一次性邀请链接拉入家人，按均摊或自定义金额拆分共享套餐——个人订阅保持私密，每人都能看清自己的份额与到期日。",
-  "own.dokploy": "<strong>即将支持 Dokploy 一键安装。</strong>官方 Dokploy 模板 PR 已合并；现在即可通过 Docker、Compose、Unraid 和 CasaOS 部署。"
+  "own.dokploy": "<strong>Dokploy 一键安装。</strong>Coinio 已在官方 Dokploy 模板列表中；也可通过 Docker、Compose、Unraid 和 CasaOS 部署。"
 }

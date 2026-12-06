@@ -40,7 +40,7 @@
   "install.scriptNote": "Docker の有無を確認し、ポート 8080 で Coinio を起動します。https 用に Cloudflare Tunnel の設定も案内します。",
   "install.dockerNote": "起動したら <span class=\"mono\">http://your-server:8080</span> を開き、アカウントを作成してください。amd64 と arm64 のイメージがあります。",
   "install.composeNote": "データはファイルと同じ場所の <span class=\"mono\">./data</span> に保存されます。<span class=\"mono\">.env</span> ファイルで <span class=\"mono\">TZ</span> を自分のタイムゾーン（例：<span class=\"mono\">Asia/Tokyo</span>）に設定してください。",
-  "install.dokployNote": "公式DokployテンプレートのPRが承認されました。まもなくテンプレート一覧からワンクリック導入できます。現在はGit経由でポート8080に展開可能です。",
+  "install.dokployNote": "CoinioはDokployのテンプレート一覧に掲載されています。プロジェクトで Create Service › Template を選び、Coinio を検索してください。Gitから展開する場合は、上のリポジトリをポート8080で使えます。",
   "install.unraidNote": "Unraid のターミナルで実行し、Docker › Add Container › Template › Coinio を選びます。",
   "also.label": "ほかの導入先",
   "also.soon": "近日対応",
@@ -64,7 +64,7 @@
   "features.remindersBody": "すべての期限日を1つのカレンダーに。更新の数日前にメール、Telegram、Discord、Slack などで通知が届き、1つのサブスクに複数のリマインダーも設定できるので、思わぬ請求に驚くことはありません。",
   "features.currencyTitle": "どの通貨でも",
   "features.currencyBody": "Netflix は円、ChatGPT はドル、サーバー代はユーロ。毎日の為替レートで、すべてを自分の通貨の合計にまとめます。",
-  "features.catalogTitle": "161のサービスを内蔵",
+  "features.catalogTitle": "162のサービスを内蔵",
   "features.catalogBody": "「spot」と入力すれば、Spotify のロゴ、カテゴリ、請求サイクルが自動で入ります。それ以外のサービスは、そのサイトのアイコンを使います。",
   "features.aiTitle": "Claude や ChatGPT に聞く",
   "features.aiBody": "OAuth 対応の MCP サーバーを内蔵。claude.ai やスマートフォンから「今週更新されるのは？」「家賃を支払い済みにして」と頼めます。",
@@ -161,5 +161,5 @@
   "footer.spreadsheet": "表計算との比較",
   "features.familyTitle": "家族・共有プラン",
   "features.familyBody": "世帯を作成し、招待リンクで家族を追加して共有サブスクを均等または任意の金額で分割。個人の契約は非公開のまま、自分の負担額を確認できます。",
-  "own.dokploy": "<strong>Dokployでワンクリック導入（近日対応）。</strong>公式DokployテンプレートPRが承認済み。現在はDocker・Compose・Unraid・CasaOSですぐ導入できます。"
+  "own.dokploy": "<strong>Dokployでワンクリック導入。</strong>Coinioは公式Dokployテンプレート一覧に掲載済み。Docker・Compose・Unraid・CasaOSでも導入できます。"
 }

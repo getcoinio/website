@@ -40,7 +40,7 @@
   "install.scriptNote": "Checks for Docker, starts Coinio on port 8080 and offers a Cloudflare Tunnel for https.",
   "install.dockerNote": "Then open <span class=\"mono\">http://your-server:8080</span> and create your account. Images for amd64 and arm64.",
   "install.composeNote": "Data lands in <span class=\"mono\">./data</span> next to the file. Set <span class=\"mono\">TZ</span> to your own time zone (e.g. <span class=\"mono\">Europe/Berlin</span>) in a <span class=\"mono\">.env</span> file.",
-  "install.dokployNote": "The official Dokploy template PR is merged — one-click install from Dokploy Templates is arriving soon. You can already deploy from Git on port 8080.",
+  "install.dokployNote": "Coinio is in the Dokploy template list: in your project, choose Create Service › Template and search for Coinio. Rather deploy from Git? Use the repository above with port 8080.",
   "install.unraidNote": "Run it in the Unraid terminal, then Docker › Add Container › Template › Coinio.",
   "also.label": "Also on",
   "also.soon": "soon",
@@ -64,7 +64,7 @@
   "features.remindersBody": "Every due date on one calendar. Email, Telegram, Discord or Slack warn you days before anything renews, with several reminders per subscription if you like.",
   "features.currencyTitle": "Any currency",
   "features.currencyBody": "Netflix in pounds, ChatGPT in dollars, hosting in euros. Daily rates roll it all into one total in your own currency.",
-  "features.catalogTitle": "161 services built in",
+  "features.catalogTitle": "162 services built in",
   "features.catalogBody": "Type \"spot\" and Spotify fills in with its logo, category and billing cycle. Anything else gets its own site's icon.",
   "features.aiTitle": "Ask Claude or ChatGPT",
   "features.aiBody": "A built-in MCP server with OAuth. Ask \"what renews this week?\" or \"mark rent as paid\" from claude.ai or your phone.",
@@ -161,5 +161,5 @@
   "footer.spreadsheet": "Tracker vs spreadsheet",
   "features.familyTitle": "Family & shared plans",
   "features.familyBody": "Create a household, invite members with single-use links, and split shared plans equally or by custom shares — personal bills stay private while everyone tracks their own share.",
-  "own.dokploy": "<strong>One-click on Dokploy (soon).</strong> Official Dokploy template PR merged; ready today with Docker, Compose, Unraid and CasaOS."
+  "own.dokploy": "<strong>One click on Dokploy.</strong> Coinio is in the official Dokploy template list; Docker, Compose, Unraid and CasaOS work too."
 }

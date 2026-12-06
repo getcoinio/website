@@ -43,7 +43,7 @@
   "steps.title": "60秒で使い始められます",
   "steps.lede": "クレジットカードもサーバー構築も不要です。",
   "steps.1": "<strong>app.getcoinio.me/signup</strong> からメール・パスキー・Google・GitHub で登録。",
-  "steps.2": "<strong>161種のプリセット</strong>から追加、または Wallos の JSON を読み込み。",
+  "steps.2": "<strong>162種のプリセット</strong>から追加、または Wallos の JSON を読み込み。",
   "steps.3": "通貨を選んで、請求前の<strong>リマインダー</strong>をオンにするだけ。",
   "move.title": "あとからセルフホストへ移すことも可能",
   "move.body": "設定 › アカウント から支払い履歴付きの JSON をダウンロードし、自分の Docker 環境へそのままインポートできます。",

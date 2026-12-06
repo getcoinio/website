@@ -47,7 +47,7 @@
   "pfaq.switch.q": "When is a subscription tracker better than a spreadsheet?",
   "pfaq.switch.a": "<p>As soon as you have yearly plans, foreign-currency tools or trials you forget to cancel—that is where passive sheets miss renewal dates.</p>",
   "pfaq.import.q": "How fast is adding my subscriptions from a sheet?",
-  "pfaq.import.a": "<p>With 161 built-in services, typing a name fills in the logo, category and cycle automatically—most people finish in two minutes.</p>",
+  "pfaq.import.a": "<p>With 162 built-in services, typing a name fills in the logo, category and cycle automatically—most people finish in two minutes.</p>",
   "pfaq.export.q": "Can I still export back to Excel or CSV?",
   "pfaq.export.a": "<p>Yes. Export subscriptions and payment history to CSV or JSON any time from Settings.</p>",
   "pfaq.currency.q": "How does Coinio handle foreign currencies?",

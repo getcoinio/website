@@ -43,7 +43,7 @@
   "steps.title": "Empieza en 60 segundos",
   "steps.lede": "Sin tarjeta y sin configurar servidores.",
   "steps.1": "Abre <strong>app.getcoinio.me/signup</strong> con correo, passkey, Google o GitHub.",
-  "steps.2": "Elige entre <strong>161 servicios integrados</strong> o importa tu JSON de Wallos.",
+  "steps.2": "Elige entre <strong>162 servicios integrados</strong> o importa tu JSON de Wallos.",
   "steps.3": "Escoge tu moneda y activa los <strong>avisos de renovación</strong>.",
   "move.title": "¿Quieres pasar a tu servidor más adelante?",
   "move.body": "Descarga tu JSON completo con el historial de pagos e impórtalo en tu contenedor Docker cuando quieras.",
